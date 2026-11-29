@@ -1,5 +1,7 @@
 # Journalist and Media List Builder MCP Server
 
+[![Glama score](https://glama.ai/mcp/servers/mambalabsdev/mcp-journalist-media-list-builder/badges/score.svg)](https://glama.ai/mcp/servers/mambalabsdev/mcp-journalist-media-list-builder)
+
 [![npm version](https://img.shields.io/npm/v/@mambalabsdev/mcp-journalist-media-list-builder)](https://www.npmjs.com/package/@mambalabsdev/mcp-journalist-media-list-builder) [![license](https://img.shields.io/github/license/mambalabsdev/mcp-journalist-media-list-builder)](https://github.com/mambalabsdev/mcp-journalist-media-list-builder/blob/main/LICENSE)
 
 <a href="https://mcprush.com/to/mcp-journalist-media-list-builder?ref=badge"><img width="380" height="200" src="https://mcprush.com/badge/mcp-journalist-media-list-builder/card.svg" alt="Journalist and Media List Builder MCP server" /></a>
