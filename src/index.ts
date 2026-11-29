@@ -206,7 +206,7 @@ server.registerTool(
       "Build a media list of journalists who recently wrote about given topics or beats. Give topics (1 to 20; quotes for an exact phrase) and optionally since_days, country, outlets_include, outlets_exclude, min_articles, and max_journalists. The actor reads recent Google News articles through the Mamba Labs News and Media Mention Monitor, reads each article page's byline, and returns one row per journalist and outlet: journalist_name, outlet, outlet_domain, author_page_url, x_handle, article_count, latest_article_title, latest_article_url, latest_published_at, topics_matched, and article_urls as evidence. Press release wires and desk or agency bylines are left out. No emails are returned. When none is found, one free summary row says why. A run that does not succeed is returned as an error with its run ID. Read-only; requires an APIFY_TOKEN; Apify charges per journalist returned plus the news run's price per article read.",
     annotations: {
       title: "Find journalists by topic",
-      readOnlyHint: true,
+      readOnlyHint: false,
       destructiveHint: false,
       idempotentHint: false,
       openWorldHint: true,
