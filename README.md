@@ -1,6 +1,6 @@
 # Journalist and Media List Builder MCP Server
 
-[![Glama score](https://glama.ai/mcp/servers/mambalabsdev/mcp-journalist-media-list-builder/badges/score.svg)](https://glama.ai/mcp/servers/mambalabsdev/mcp-journalist-media-list-builder)
+[![Glama score](https://glama.ai/mcp/servers/mambalabsdev/mcp-journalist-media-list-builder/badges/score.svg)](https://glama.ai/mcp/servers/mambalabsdev/mcp-journalist-media-list-builder) <a href="https://serverdex.io/server/com-mambabuilt-mcp-journalist-media-list-builder?utm_source=badge"><img src="https://serverdex.io/brand/badge.svg" alt="Journalist Media List Builder: listed on Serverdex" width="123" height="40" loading="lazy"></a>
 
 [![npm version](https://img.shields.io/npm/v/@mambalabsdev/mcp-journalist-media-list-builder)](https://www.npmjs.com/package/@mambalabsdev/mcp-journalist-media-list-builder) [![license](https://img.shields.io/github/license/mambalabsdev/mcp-journalist-media-list-builder)](https://github.com/mambalabsdev/mcp-journalist-media-list-builder/blob/main/LICENSE)
 
