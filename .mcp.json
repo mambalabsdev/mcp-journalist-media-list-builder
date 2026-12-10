@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-journalist-media-list-builder"
+        "@mambalabsdev/mcp-journalist-media-list-builder@1.0.2"
       ],
       "env": {
         "APIFY_TOKEN": "your-apify-token"
