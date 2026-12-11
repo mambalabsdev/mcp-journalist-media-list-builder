@@ -8,6 +8,8 @@
 
 An MCP server for the Mamba Labs Journalist and Media List Builder actor on Apify. Give it the beats or topics you want press for. It finds recent news articles on each one, reads the byline on each article page, and returns one row per journalist and outlet: name, outlet, author page, how many matching articles they wrote and on how many of your topics, their first and latest one, and the article links as proof.
 
+![Journalist and Media List Builder output sample](docs/screenshots/journalist-media-list-builder.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
